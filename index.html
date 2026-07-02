@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IHOP Smart Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>IHOP Smart Service</h2>
+    <a href="#inicio">Inicio</a>
+    <a href="#reservas">Reservas</a>
+    <a href="#promociones">Promociones</a>
+    <a href="#quejas">Quejas</a>
+    <a href="#panel">Panel</a>
+</nav>
+
+<section id="inicio" class="hero">
+    <h1>IHOP Smart Service</h1>
+    <p>Sistema web para reducir tiempos de espera, organizar reservas y mejorar la atención al cliente.</p>
+    <a class="boton" href="#reservas">Reservar mesa</a>
+</section>
+
+<section id="reservas" class="seccion">
+    <h2>Reservar mesa</h2>
+
+    <form id="formReserva" class="formulario">
+        <input type="text" id="nombreReserva" placeholder="Nombre del cliente" required>
+        <input type="tel" id="telefonoReserva" placeholder="Teléfono" required>
+        <input type="email" id="correoReserva" placeholder="Correo electrónico" required>
+        <input type="number" id="personasReserva" placeholder="Número de personas" required>
+        <input type="date" id="fechaReserva" required>
+        <input type="time" id="horaReserva" required>
+        <button type="submit">Guardar reserva</button>
+    </form>
+</section>
+
+<section id="promociones" class="seccion blanca">
+    <h2>Promociones</h2>
+
+    <div class="tarjetas">
+        <div class="tarjeta">
+            <h3>🥞 Combo Hotcakes</h3>
+            <p>Hotcakes, café y fruta a precio especial.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>🍳 Desayuno Familiar</h3>
+            <p>Paquete familiar para fines de semana.</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>☕ Café gratis</h3>
+            <p>Café gratis al reservar desde la página.</p>
+        </div>
+    </div>
+</section>
+
+<section id="quejas" class="seccion">
+    <h2>Quejas y sugerencias</h2>
+
+    <form id="formQueja" class="formulario">
+        <input type="text" id="nombreQueja" placeholder="Nombre" required>
+
+        <select id="tipoQueja" required>
+            <option value="">Selecciona el tipo</option>
+            <option>Servicio</option>
+            <option>Limpieza</option>
+            <option>Precios</option>
+            <option>Atención al cliente</option>
+        </select>
+
+        <textarea id="comentarioQueja" placeholder="Escribe tu comentario" required></textarea>
+
+        <button type="submit">Enviar comentario</button>
+    </form>
+</section>
+
+<section id="panel" class="seccion blanca">
+    <h2>Panel administrativo</h2>
+
+    <div class="tarjetas">
+        <div class="tarjeta">
+            <h3>Total de reservas</h3>
+            <p id="totalReservas">0</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Total de comentarios</h3>
+            <p id="totalQuejas">0</p>
+        </div>
+    </div>
+
+    <h3>Reservas registradas</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Teléfono</th>
+                <th>Correo</th>
+                <th>Personas</th>
+                <th>Fecha</th>
+                <th>Hora</th>
+            </tr>
+        </thead>
+        <tbody id="tablaReservas"></tbody>
+    </table>
+
+    <h3>Quejas registradas</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Tipo</th>
+                <th>Comentario</th>
+            </tr>
+        </thead>
+        <tbody id="tablaQuejas"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
